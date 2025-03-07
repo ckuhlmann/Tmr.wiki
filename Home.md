@@ -1,3 +1,3 @@
 Welcome to the Tmr wiki!
 
-[[gitlab tokens and credential manager]]
+[[Configure gitlab authentication by access tokens in windows credential manager (requires Git Credential Manager to be enabled)]]
